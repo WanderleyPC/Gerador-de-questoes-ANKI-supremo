@@ -68,7 +68,7 @@ def processar_todos_questoes_md(pasta_base):
 
 if __name__ == "__main__":
     # Pasta base onde estão os decks
-    pasta_anki = r'c:\Users\wj511\Área de Trabalho\Meus projetos\Gerador de questões supremo\Pasta do ANKI'
+    pasta_anki = r'c:\Users\wj511\Área de Trabalho\Meus projetos\Gerador-de-questoes-ANKI-supremo\Pasta do ANKI'
     
     print("="*60)
     print("  FORMATADOR DE ARQUIVOS MARKDOWN PARA ANKI")
